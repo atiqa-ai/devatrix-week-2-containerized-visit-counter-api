@@ -15,4 +15,3 @@ Only publish real results from the running lab. The local Ubuntu host has report
 | 07-security-validation.png | API UID and Redis unpublished port/network checks |
 | 08-test-results.png | Actual integration test summary |
 
-Store screenshots under `screenshots/`. Sanitized actual logs are sufficient under the brief; screenshots are optional when suitable logs are included. The integration script writes to `logs/smoke-test.txt`. Review all images and logs for tokens, personal information, credentials or private paths before committing. Do not edit results to imply success.
