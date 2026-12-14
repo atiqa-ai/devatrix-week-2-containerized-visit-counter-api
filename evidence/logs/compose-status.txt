@@ -1,0 +1,3 @@
+NAME                                                      IMAGE                                                 COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+devatrix-week-2-containerized-visit-counter-api-api-1     devatrix-week-2-containerized-visit-counter-api-api   "gunicorn --bind 0.0…"   api       33 seconds ago   Up 29 seconds (healthy)   127.0.0.1:8080->5000/tcp
+devatrix-week-2-containerized-visit-counter-api-redis-1   redis:7.4-alpine                                      "docker-entrypoint.s…"   redis     33 seconds ago   Up 32 seconds (healthy)   6379/tcp

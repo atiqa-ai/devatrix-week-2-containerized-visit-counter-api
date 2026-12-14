@@ -1,0 +1,6 @@
+=== Non-root Application User ===
+uid=10001(app) gid=10001(app) groups=10001(app)
+=== Redis Port Bindings ===
+{}
+=== Git Configuration Protection ===
+.env

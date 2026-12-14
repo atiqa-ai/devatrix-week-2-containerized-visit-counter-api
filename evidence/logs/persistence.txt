@@ -1,0 +1,8 @@
+=== Redis Persistent Storage ===
+DRIVER    VOLUME NAME
+local     devatrix-week-2-containerized-visit-counter-api_redis_data
+=== Redis AOF Configuration ===
+appendonly
+yes
+=== Stored Visit Count ===
+6

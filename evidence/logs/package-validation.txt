@@ -1,0 +1,24 @@
+PASS: Python syntax scripts/smoke-test.py
+PASS: Python syntax tests/test_app.py
+PASS: Python syntax src/app.py
+PASS: Bash syntax scripts/smoke-test.sh
+PASS: Compose YAML parses; exactly two services
+PASS: Redis private network and no host port (static)
+PASS: Both health checks and dependency readiness (static)
+PASS: Named volume and AOF settings (static)
+PASS: Non-root Dockerfile declaration (static)
+PASS: All direct Python dependencies pinned
+PASS: Git ignores .env (temporary repository)
+PASS: Git ignores .env.local (temporary repository)
+PASS: Git ignores private.pem (temporary repository)
+PASS: Git permits .env.example
+PASS: Local Markdown link README.md -> docs/architecture.md
+PASS: Local Markdown link README.md -> docs/test-results.md
+PASS: Local Markdown link README.md -> docs/troubleshooting.md
+PASS: Local Markdown link README.md -> docs/requirements.md
+PASS: Local Markdown link README.md -> evidence/README.md
+PASS: Local Markdown link evidence/screenshots/README.md -> ../README.md
+PASS: No real .env in package
+NOT RUN: Docker build, Compose runtime, outage/recovery, persistence, and integration tests (Docker unavailable).
+NOT RUN: Flask unit tests (Flask/redis packages unavailable).
+NOT RUN: vulnerability scan, GitHub push, portal submission.

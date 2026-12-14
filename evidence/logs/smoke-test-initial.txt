@@ -1,0 +1,17 @@
+PASS: TC-01 both containers healthy
+PASS: TC-02 root returns 200
+PASS: TC-03 health returns 200
+PASS: TC-04 increment by one
+PASS: TC-05 accumulated count
+PASS: TC-06 Redis outage detected
+PASS: TC-07 outage responses sanitized
+PASS: TC-08 Redis recovered
+PASS: TC-09 API recovered with count intact
+PASS: TC-10 count survives restart
+PASS: TC-11 count survives container recreation
+PASS: TC-12 non-root runtime UID
+PASS: TC-13 Redis unpublished and internal network
+SKIP: TC-14 initialize Git and rerun to verify ignore rules
+PASS: TC-15 health checks do not increment
+Counter before test: 0; after test: 3
+Integration sequence completed; review any SKIP lines.

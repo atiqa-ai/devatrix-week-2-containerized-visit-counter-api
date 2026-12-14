@@ -1,0 +1,33 @@
+=== Nginx HTTP Response ===
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0
+  0    896   0      0   0      0      0      0                              0
+  0    896   0      0   0      0      0      0                              0
+  0    896   0      0   0      0      0      0                              0
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Mon, 14 Dec 2026 17:10:39 GMT
+Content-Type: text/html
+Content-Length: 896
+Last-Modified: Wed, 02 Dec 2026 18:21:47 GMT
+Connection: keep-alive
+ETag: "6b1061bb-380"
+Accept-Ranges: bytes
+
+=== Nginx Logs ===
+2026/12/14 17:10:36 [notice] 1#1: start worker process 33
+2026/12/14 17:10:36 [notice] 1#1: start worker process 34
+2026/12/14 17:10:36 [notice] 1#1: start worker process 35
+2026/12/14 17:10:36 [notice] 1#1: start worker process 36
+2026/12/14 17:10:36 [notice] 1#1: start worker process 37
+2026/12/14 17:10:36 [notice] 1#1: start worker process 38
+2026/12/14 17:10:36 [notice] 1#1: start worker process 39
+2026/12/14 17:10:36 [notice] 1#1: start worker process 40
+2026/12/14 17:10:36 [notice] 1#1: start worker process 41
+172.17.0.1 - - [14/Dec/2026:17:10:39 +0000] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0" "-"
+=== Stop Container ===
+devatrix-w2-nginx-practice
+=== Remove Practice Container ===
+devatrix-w2-nginx-practice

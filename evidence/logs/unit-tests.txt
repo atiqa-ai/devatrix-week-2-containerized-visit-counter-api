@@ -1,0 +1,13 @@
+ Container devatrix-week-2-containerized-visit-counter-api-api-run-930a07f53d30 Creating
+ Container devatrix-week-2-containerized-visit-counter-api-api-run-930a07f53d30 Created
+test_empty_count (test_app.CounterTests.test_empty_count) ... ok
+test_health_does_not_write (test_app.CounterTests.test_health_does_not_write) ... ok
+test_increment (test_app.CounterTests.test_increment) ... ok
+test_outage_is_sanitized (test_app.CounterTests.test_outage_is_sanitized) ... ok
+test_recovery (test_app.CounterTests.test_recovery) ... ok
+test_root (test_app.CounterTests.test_root) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.068s
+
+OK

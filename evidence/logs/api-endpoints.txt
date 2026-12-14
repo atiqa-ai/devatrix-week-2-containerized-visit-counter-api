@@ -1,0 +1,29 @@
+=== Root Endpoint ===
+HTTP/1.1 200 OK
+Server: gunicorn
+Date: Mon, 14 Dec 2026 17:06:38 GMT
+Connection: keep-alive
+Content-Type: application/json
+Content-Length: 62
+
+{"endpoints":["/health","/visits"],"service":"visit-counter"}
+
+=== Health Endpoint ===
+HTTP/1.1 200 OK
+Server: gunicorn
+Date: Mon, 14 Dec 2026 17:06:38 GMT
+Connection: keep-alive
+Content-Type: application/json
+Content-Length: 41
+
+{"redis":"connected","status":"healthy"}
+
+=== Visit Counter ===
+HTTP/1.1 200 OK
+Server: gunicorn
+Date: Mon, 14 Dec 2026 17:06:38 GMT
+Connection: keep-alive
+Content-Type: application/json
+Content-Length: 13
+
+{"visits":6}
